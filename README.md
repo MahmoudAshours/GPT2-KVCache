@@ -1,5 +1,10 @@
 # GPT-2 KV Cache Implementation
 
+![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Status](https://img.shields.io/badge/status-active-success.svg)
+
 A from-scratch implementation of Key-Value caching for GPT-2, demonstrating how modern transformer inference optimization works under the hood.
 
 ## 🎯 Overview
